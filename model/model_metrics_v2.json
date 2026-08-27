@@ -1,0 +1,40 @@
+{
+    "model_version": "V2",
+    "best_model": "Random Forest V2",
+    "logistic_regression": {
+        "model": "LOGISTIC REGRESSION V2",
+        "accuracy": 0.6085043988269795,
+        "precision": 0.6145251396648045,
+        "recall": 0.6303724928366762,
+        "f1": 0.6223479490806223,
+        "roc_auc": 0.6442258877788964
+    },
+    "random_forest": {
+        "model": "RANDOM FOREST V2",
+        "accuracy": 0.6085043988269795,
+        "precision": 0.6265432098765432,
+        "recall": 0.5816618911174785,
+        "f1": 0.6032689450222882,
+        "roc_auc": 0.6474526102033266
+    },
+    "training_records": 2726,
+    "testing_records": 682,
+    "features": [
+        "invoice_amount",
+        "log_invoice_amount",
+        "days_overdue",
+        "payment_terms_days",
+        "delay_vs_terms_ratio",
+        "previous_invoice_count",
+        "previous_paid_count",
+        "historical_paid_ratio",
+        "previous_unpaid_count",
+        "average_payment_delay",
+        "previous_dispute_count",
+        "dispute_pressure",
+        "customer_history_score",
+        "industry",
+        "customer_type",
+        "po_match"
+    ]
+}

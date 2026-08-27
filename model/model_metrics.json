@@ -1,0 +1,34 @@
+{
+    "best_model": "Random Forest",
+    "logistic_regression": {
+        "model": "LOGISTIC REGRESSION",
+        "accuracy": 0.6129032258064516,
+        "precision": 0.6203966005665722,
+        "recall": 0.6275071633237822,
+        "f1": 0.6239316239316239,
+        "roc_auc": 0.6443377474896099
+    },
+    "random_forest": {
+        "model": "RANDOM FOREST",
+        "accuracy": 0.6041055718475073,
+        "precision": 0.6172106824925816,
+        "recall": 0.5959885386819485,
+        "f1": 0.6064139941690962,
+        "roc_auc": 0.6461016890816318
+    },
+    "training_records": 2726,
+    "testing_records": 682,
+    "features": [
+        "invoice_amount",
+        "days_overdue",
+        "payment_terms_days",
+        "industry",
+        "customer_type",
+        "previous_invoice_count",
+        "previous_paid_count",
+        "historical_paid_ratio",
+        "average_payment_delay",
+        "previous_dispute_count",
+        "po_match"
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "dataset": {
+        "overdue_invoices": 3408
+    },
+    "autonomy": {
+        "auto_approved": 1561,
+        "human_review": 1847,
+        "auto_approval_rate": 45.8,
+        "human_review_rate": 54.2
+    },
+    "revenue": {
+        "revenue_at_risk": 1527265602.95,
+        "expected_recovery": 762621237.0,
+        "expected_recovery_rate": 49.93,
+        "value_auto_approved": 421706186.06,
+        "value_human_review": 1105559416.89,
+        "expected_auto_recovery": 209468436.62,
+        "expected_human_recovery": 553152800.37
+    },
+    "recommended_actions": {
+        "REQUEST_INTERNAL_APPROVAL_UPDATE": 1155,
+        "SEND_PAYMENT_LINK": 531,
+        "ESCALATE": 459,
+        "SEND_REMINDER": 396,
+        "REQUEST_DOCUMENT_RECONCILIATION": 334,
+        "TRACK_PROMISE": 286,
+        "OFFER_PAYMENT_PLAN": 247
+    },
+    "final_actions": {
+        "HUMAN_REVIEW": 1847,
+        "REQUEST_INTERNAL_APPROVAL_UPDATE": 994,
+        "REQUEST_DOCUMENT_RECONCILIATION": 282,
+        "TRACK_PROMISE": 247,
+        "SEND_PAYMENT_LINK": 37,
+        "SEND_REMINDER": 1
+    },
+    "diagnoses": {
+        "ADMINISTRATIVE_DELAY": 1155,
+        "PAYMENT_DELAY": 885,
+        "HIGH_COLLECTION_RISK": 451,
+        "PO_MISMATCH": 334,
+        "PROMISE_TO_PAY": 286,
+        "CASH_FLOW_ISSUE": 247,
+        "CUSTOMER_PAYMENT_RISK": 50
+    },
+    "policy_flags": {
+        "LOW_DIAGNOSIS_CONFIDENCE": 885,
+        "HIGH_RISK_ACTION": 593,
+        "HIGH_VALUE_INVOICE": 369
+    }
+}

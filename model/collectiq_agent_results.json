@@ -1,0 +1,211 @@
+[
+    {
+        "invoice_id": "INV_009955",
+        "customer_id": "CUST_00179",
+        "invoice_amount": 570217.11,
+        "days_overdue": 83,
+        "payment_probability": 0.3696,
+        "expected_recovery": 210761.01,
+        "diagnosis": {
+            "diagnosis": "ADMINISTRATIVE_DELAY",
+            "confidence": 0.86,
+            "reason": "Customer communication indicates internal approval or processing delay."
+        },
+        "communication_signals": [
+            {
+                "type": "ADMINISTRATIVE_DELAY",
+                "message": "Our accounts team is still processing the invoice."
+            }
+        ],
+        "invoice_signals": [
+            {
+                "type": "SEVERE_OVERDUE",
+                "value": 83.0
+            },
+            {
+                "type": "STRONG_PAYMENT_HISTORY",
+                "value": 1.0
+            }
+        ],
+        "recommended_action": {
+            "action": "REQUEST_INTERNAL_APPROVAL_UPDATE",
+            "priority": "MEDIUM",
+            "reason": "Follow up on the customer's internal approval process."
+        },
+        "policy": {
+            "decision": "AUTO_APPROVED",
+            "approved": true,
+            "final_action": "REQUEST_INTERNAL_APPROVAL_UPDATE",
+            "reason": "The recommendation passed all configured policy checks.",
+            "policy_flags": []
+        }
+    },
+    {
+        "invoice_id": "INV_002723",
+        "customer_id": "CUST_01964",
+        "invoice_amount": 134444.21,
+        "days_overdue": 179,
+        "payment_probability": 0.2839,
+        "expected_recovery": 38168.82,
+        "diagnosis": {
+            "diagnosis": "PO_MISMATCH",
+            "confidence": 0.91,
+            "reason": "The invoice or customer communication indicates a purchase-order mismatch."
+        },
+        "communication_signals": [
+            {
+                "type": "PO_MISMATCH",
+                "message": "There appears to be an issue with the PO number."
+            },
+            {
+                "type": "PO_MISMATCH",
+                "message": "The PO amount and invoice amount are different."
+            },
+            {
+                "type": "PO_MISMATCH",
+                "message": "Please check the invoice against the purchase order."
+            }
+        ],
+        "invoice_signals": [
+            {
+                "type": "SEVERE_OVERDUE",
+                "value": 179.0
+            },
+            {
+                "type": "STRONG_PAYMENT_HISTORY",
+                "value": 0.8
+            },
+            {
+                "type": "PO_MISMATCH"
+            }
+        ],
+        "recommended_action": {
+            "action": "REQUEST_DOCUMENT_RECONCILIATION",
+            "priority": "HIGH",
+            "reason": "Resolve the PO/invoice mismatch before requesting payment."
+        },
+        "policy": {
+            "decision": "HUMAN_REVIEW",
+            "approved": false,
+            "final_action": "HUMAN_REVIEW",
+            "reason": "Payment likelihood is low and the case requires additional human judgment.",
+            "policy_flags": [
+                "LOW_PAYMENT_PROBABILITY"
+            ]
+        }
+    },
+    {
+        "invoice_id": "INV_009879",
+        "customer_id": "CUST_01715",
+        "invoice_amount": 167362.9,
+        "days_overdue": 82,
+        "payment_probability": 0.4125,
+        "expected_recovery": 69035.57,
+        "diagnosis": {
+            "diagnosis": "HIGH_COLLECTION_RISK",
+            "confidence": 0.78,
+            "reason": "The invoice has remained overdue for an extended period."
+        },
+        "communication_signals": [],
+        "invoice_signals": [
+            {
+                "type": "SEVERE_OVERDUE",
+                "value": 82.0
+            },
+            {
+                "type": "STRONG_PAYMENT_HISTORY",
+                "value": 1.0
+            },
+            {
+                "type": "REPEATED_DISPUTES",
+                "value": 3
+            }
+        ],
+        "recommended_action": {
+            "action": "ESCALATE",
+            "priority": "HIGH",
+            "reason": "Low payment likelihood or prolonged overdue status warrants escalation."
+        },
+        "policy": {
+            "decision": "HUMAN_REVIEW",
+            "approved": false,
+            "final_action": "HUMAN_REVIEW",
+            "reason": "This action can materially affect the customer relationship and requires human approval.",
+            "policy_flags": [
+                "HIGH_RISK_ACTION"
+            ]
+        }
+    },
+    {
+        "invoice_id": "INV_008271",
+        "customer_id": "CUST_01966",
+        "invoice_amount": 16346.5,
+        "days_overdue": 180,
+        "payment_probability": 0.2969,
+        "expected_recovery": 4852.52,
+        "diagnosis": {
+            "diagnosis": "HIGH_COLLECTION_RISK",
+            "confidence": 0.78,
+            "reason": "The invoice has remained overdue for an extended period."
+        },
+        "communication_signals": [],
+        "invoice_signals": [
+            {
+                "type": "SEVERE_OVERDUE",
+                "value": 180.0
+            }
+        ],
+        "recommended_action": {
+            "action": "ESCALATE",
+            "priority": "HIGH",
+            "reason": "Low payment likelihood or prolonged overdue status warrants escalation."
+        },
+        "policy": {
+            "decision": "HUMAN_REVIEW",
+            "approved": false,
+            "final_action": "HUMAN_REVIEW",
+            "reason": "This action can materially affect the customer relationship and requires human approval.",
+            "policy_flags": [
+                "HIGH_RISK_ACTION"
+            ]
+        }
+    },
+    {
+        "invoice_id": "INV_006720",
+        "customer_id": "CUST_00177",
+        "invoice_amount": 2940703.22,
+        "days_overdue": 52,
+        "payment_probability": 0.4343,
+        "expected_recovery": 1277207.51,
+        "diagnosis": {
+            "diagnosis": "CUSTOMER_PAYMENT_RISK",
+            "confidence": 0.76,
+            "reason": "Historical payment behavior indicates an elevated collection risk."
+        },
+        "communication_signals": [],
+        "invoice_signals": [
+            {
+                "type": "SIGNIFICANT_OVERDUE",
+                "value": 52.0
+            },
+            {
+                "type": "WEAK_PAYMENT_HISTORY",
+                "value": 0.448
+            }
+        ],
+        "recommended_action": {
+            "action": "SEND_PAYMENT_LINK",
+            "priority": "MEDIUM",
+            "reason": "Moderate payment likelihood suggests a direct payment facilitation step."
+        },
+        "policy": {
+            "decision": "HUMAN_REVIEW",
+            "approved": false,
+            "final_action": "HUMAN_REVIEW",
+            "reason": "High-value financial cases require human approval before action.",
+            "policy_flags": [
+                "HIGH_VALUE_INVOICE"
+            ]
+        }
+    }
+]
